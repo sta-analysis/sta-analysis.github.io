@@ -54,8 +54,8 @@
     },
   "2026-11-24": {
     "name": "Ryan Bushling",
-    "title": "TBC",
-    "abstract": "TBC"
+    "title": "Upper box and packing dimension estimates for unions of line segments",
+    "abstract": "The generalized Kakeya conjecture posits that a set in Rd containing a line segment in an s-dimensional set of directions should have Hausdorff dimension at least 1+s. It has long been known that the Kakeya maximal conjecture, which concerns the boundedness of a certain operator between Lp spaces, implies the generalized Kakeya conjecture. Two less-known but closely-related conjectures are Oberlin's conjecture, which concerns the dimension of a union of lines in terms of the dimension of the underlying family of lines in the affine Grassmannian, and Keleti's line segment extension conjecture, which posits that the dimension of a union of line segments should always equal the dimension of the union of the corresponding lines. This talk concerns the upper box and packing dimension variants of the generalized Kakeya conjecture, Oberlin's conjecture, and Keleti's conjecture. In particular, we show that, although the relationships between these problems are much more tenuous than in the Hausdorff dimension regime, the Kakeya maximal and Nikodým maximal conjectures respectively imply the variants of the generalized Kakeya conjecture and Keleti's conjecture for these notions of dimension. Time permitting, we will also say a word about the variants of Oberlin's conjecture."
     },
   "2026-12-01": {
     "name": "Lars Olsen",
